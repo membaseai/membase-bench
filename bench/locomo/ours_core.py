@@ -1,4 +1,4 @@
-"""Run LoCoMo through unibaseio-membase-core."""
+"""Run LoCoMo through membase-core."""
 
 from __future__ import annotations
 
